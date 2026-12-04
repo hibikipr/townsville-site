@@ -316,7 +316,7 @@
         <span class="bay-label">01<br>PRINTING</span>
         <div class="bay-ships">
           <a class="ship is-active" href="https://nozzlecast.townsville.cc" target="_blank" rel="noopener" style="--saber:#4cc9ff; --tint:#bff0ff;"
-             data-pitch="Print monitoring for Bambu Lab printers, with spool scanning built in — your whole fleet, from your pocket." data-store="https://apps.apple.com/app/id6807135097" data-qr="nozzlecast" data-where="iOS · App Store">
+             data-pitch="Print monitoring for Bambu Lab printers, with spool scanning built in — your whole fleet, from your pocket." data-store="https://apps.apple.com/app/id6807135097" data-android="https://github.com/hibikipr/nozzlecast-android/releases" data-qr="nozzlecast" data-where="iOS · App Store · Android beta">
             <img src="assets/nozzlecast-icon.webp" alt=""><span class="ios">iOS</span><span class="ship-name">NozzleCast</span>
           </a>
           <a class="ship" href="https://filatint.townsville.cc" style="--saber:#ff5fb8; --tint:#ffd6ec;"
@@ -366,12 +366,13 @@
         <div>
           <div class="readout-head">
             <span class="readout-name">NozzleCast</span>
-            <span class="readout-where">iOS · App Store</span>
+            <span class="readout-where">iOS · App Store · Android beta</span>
           </div>
           <p class="readout-pitch">Print monitoring for Bambu Lab printers, with spool scanning built in — your whole fleet, from your pocket.</p>
           <div class="readout-actions">
             <a class="launch" href="https://apps.apple.com/app/id6807135097" target="_blank" rel="noopener">Get it on the App Store →</a>
             <a class="launch-alt" href="https://nozzlecast.townsville.cc" target="_blank" rel="noopener">nozzlecast.townsville.cc</a>
+            <a class="launch-alt launch-android" href="https://github.com/hibikipr/nozzlecast-android/releases" target="_blank" rel="noopener">Android beta on GitHub ↗</a>
           </div>
         </div>
         <!-- One QR per iOS app, pointing at its App Store listing; the script shows the selected one. -->
@@ -411,6 +412,9 @@
       alt.hidden = !ship.dataset.store;
       alt.href = ship.href;
       alt.textContent = site.hostname;
+      const android = readout.querySelector('.launch-android');
+      android.hidden = !ship.dataset.android;
+      if (ship.dataset.android) android.href = ship.dataset.android;
       beam.hidden = !ship.dataset.qr;
       beam.querySelectorAll('.qr').forEach(qr => qr.classList.toggle('is-on', qr.dataset.app === ship.dataset.qr));
     };
@@ -433,7 +437,7 @@
       <div class="side-left">
         <div class="top-row">
           <span class="stripe" style="--tint:#bff0ff; --saber:#4cc9ff;"></span>
-          <span class="eyebrow">FEATURED · iOS</span>
+          <span class="eyebrow">FEATURED · iOS + ANDROID</span>
           <span class="chip">Available on the App Store</span>
         </div>
         <div class="name-row">
@@ -445,6 +449,7 @@
         <div class="pill-row">
           <a class="promo-link" href="https://nozzlecast.townsville.cc/#promo-heading" target="_blank" rel="noopener"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg>Watch the 30-second promo</a>
           <a class="promo-link" href="https://github.com/hibikipr/NozzleCast" target="_blank" rel="noopener">Source on GitHub ↗</a>
+          <a class="promo-link" href="https://github.com/hibikipr/nozzlecast-android/releases" target="_blank" rel="noopener">Android beta on GitHub ↗</a>
         </div>
       </div>
       <div class="side-right">
