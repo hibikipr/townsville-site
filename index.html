@@ -115,7 +115,7 @@
     font-family: "JetBrains Mono"; font-size: 10px; color: var(--body);
     max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   }
-  .ship .ios {
+  .ship .ios, .ship .soon {
     position: absolute; top: 2px; right: 6px; padding: 1px 5px; border-radius: 999px;
     font-family: "JetBrains Mono"; font-size: 8px; letter-spacing: .06em;
     background: var(--saber); color: #06101f;
@@ -228,6 +228,7 @@
   .card.soon {
     background: var(--card-soon); border: 1px dashed color-mix(in srgb, var(--saber) 30%, transparent);
   }
+  .card .soon-tag { align-self: flex-start; font-family: "JetBrains Mono"; font-size: 11px; letter-spacing: .08em; padding: 3px 9px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--saber) 50%, transparent); color: var(--label); }
   .card .name-row { display: flex; align-items: center; gap: 14px; }
   .card .name-row img { width: 56px; height: 56px; border-radius: 13px; box-shadow: 0 0 18px color-mix(in srgb, var(--saber) 35%, transparent); }
   .card h3 { font-size: 18px; letter-spacing: .03em; }
@@ -358,6 +359,10 @@
           <a class="ship" href="https://listnudge.townsville.cc" style="--saber:#b07cff; --tint:#ecdcff;"
              data-pitch="One list. Everyone's on it. Shared grocery lists that nudge you at the store." data-store="https://apps.apple.com/app/id6792314130" data-qr="listnudge" data-where="iPhone">
             <img src="assets/listnudge-icon.webp" alt=""><span class="ios">iOS</span><span class="ship-name">ListNudge</span>
+          </a>
+          <a class="ship" href="https://parkreel.townsville.cc" style="--saber:#30e8f4; --tint:#c8fbff;"
+             data-pitch="Your own Plex movies and shows on the CarPlay screen while you're parked, plus iPhone, iPad and Apple TV." data-where="Coming soon · App Store">
+            <img src="assets/parkreel-icon.webp" alt=""><span class="soon">SOON</span><span class="ship-name">ParkReel</span>
           </a>
         </div>
       </div>
@@ -560,6 +565,16 @@
         </a>
         <a class="promo-link" href="https://listnudge.townsville.cc/#promo-heading"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1l7 4-7 4z" fill="currentColor"/></svg>Watch the 30-second promo</a>
       </div>
+      <a class="card soon" href="https://parkreel.townsville.cc" style="--saber:#30e8f4; --tint:#c8fbff; --label:#7ff2f9;">
+        <span class="stripe"></span>
+        <div class="name-row">
+          <img src="assets/parkreel-icon.webp" alt="ParkReel app icon">
+          <h3>ParkReel</h3>
+        </div>
+        <p class="desc">Your own Plex library on the CarPlay screen while you're parked, and on iPhone, iPad and Apple TV.</p>
+        <span class="soon-tag">COMING SOON</span>
+        <span class="link-label">parkreel.townsville.cc →</span>
+      </a>
     </div>
   </section>
 </main>
